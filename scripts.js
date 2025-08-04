@@ -61,14 +61,12 @@ const romanNumerals = [
 ]
 
 submitButton.addEventListener("click", () => {
-    romanResult.innerText = userInput.value;  
     resultBox.style.display = "none" ? "block" : "none";
     convertInput(userInput.value);
 });
 
 userInput.addEventListener("keydown", (e) => {
     if (e.key === "Enter") {
-    romanResult.innerText = userInput.value;  
     resultBox.style.display = "none" ? "block" : "none";
     convertInput(userInput.value);
     } else {
@@ -86,12 +84,7 @@ function convertInput() {
         romanResult.textContent = "Please enter a number less than or equal to 3999";
     }   else if (intInput < 0) {
         romanResult.textContent = "Please enter a number greater than or equal to 1";
-    }
-    
-    
-    
-    
-    else {    
+    }   else {    
     romanNumerals.forEach(({numberAssignment, numeral}) => {
         while (intInput >= numberAssignment) {
             intInput -= numberAssignment;
