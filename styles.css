@@ -1,0 +1,61 @@
+body {
+    background-color: darkslategrey;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 150px;
+    font-size: 3rem;
+    color: antiquewhite;
+}
+
+.container {
+    width: 400px;
+    margin: auto;
+    padding-bottom: 20px;
+    background-color: #3b3b4f;
+    text-align: center;
+    border: 2px solid white;
+    border-radius: 10px;
+    color: white;
+}
+
+input {
+    width: 80%;;
+    height: 100px;
+    background-color: black;
+    border: 1px solid white;
+    color: white;
+    font-size: 3rem;
+}
+
+#submit__btn {
+    width: 100px;
+    height: 30px;
+    display: block;
+    margin: auto;
+    margin-top: 10px;
+    background-image: linear-gradient(#fecc4c, #ffac33);
+    cursor: pointer;
+    border-radius: 5px;
+    transform: scale(1.1);
+}
+
+#result__box {
+    display: none;
+    width: 400px;
+    margin: 20px auto auto auto;
+    background-color: #3b3b4f;
+    text-align: center;
+    border: 2px solid white;
+    border-radius: 10px;
+    color: white;
+    justify-content: center;
+}
+
+#roman__result {
+    margin: auto;
+    padding: 15px 0px;
+    font-size: 1.5rem;
+    font-size: 3rem;
+}
